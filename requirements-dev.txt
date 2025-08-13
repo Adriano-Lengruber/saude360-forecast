@@ -1,0 +1,43 @@
+# Include production dependencies
+-r requirements.txt
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+httpx==0.25.2  # For testing FastAPI
+
+# Code Quality
+black==23.11.0
+isort==5.12.0
+ruff==0.1.6
+mypy==1.7.1
+pre-commit==3.6.0
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.4.8
+mkdocs-mermaid2-plugin==1.1.1
+
+# Development Tools
+ipython==8.17.2
+jupyter==1.0.0
+notebook==7.0.6
+
+# Profiling and Debugging
+memory-profiler==0.61.0
+line-profiler==4.1.1
+
+# Database Tools
+pgcli==4.0.1
+
+# Environment Management
+python-dotenv==1.0.0
+
+# Type Stubs
+types-requests==2.31.0.10
+types-python-dateutil==2.8.19.14
+
+# Linting for Notebooks
+nbqa==1.7.1
